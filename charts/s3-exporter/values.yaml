@@ -54,7 +54,6 @@ podSecurityContext:
   seccompProfile:
     type: RuntimeDefault
 
-
 # Extra args to the exporter (see `s3_exporter --help`).
 extraArgs: []
 

@@ -1,4 +1,4 @@
 s3-exporter
 bin/**
 *.tar.gz
-
+!charts/s3-exporter
